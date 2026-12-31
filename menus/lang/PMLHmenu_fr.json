@@ -1,0 +1,46 @@
+{
+	"PMLH_title": "Peer Mod List Highlighter",
+	"PMLH_desc": "Modifier les paramètres de PMLH.",
+	"PMLH_blank": "",
+	
+	"PMLHjoinmods": "Voir la liste des mods",
+	"PMLHjoinmods_desc": "Lorsqu'un nouveau joueur rejoint votre salon, affichez sa liste de mods en mettant en évidence les éléments pertinents.",
+	"PMLH_profile_button": "Lien vers le profil",
+	"PMLH_profile_button_desc": "Ajoute un bouton qui ouvre le profil Steam du joueur (si disponible) dans votre navigateur d'overlay. Ce bouton se trouve au-dessus des mods du joueur dans le menu de la liste des joueurs.",
+	
+	"PMLH_folder_in_player_menu": "Dossier « Mods » dans la liste des joueurs",
+	"PMLH_folder_in_player_menu_desc": "Ajoute le nom du mod, après le nom du mod, dans la liste des mods du joueur dans le menu « Liste des joueurs ».",
+	"PMLH_folder_in_crimenet": "Dossier « Mods » sur crime.net (Survoler)",
+	"PMLH_folder_in_crimenet_desc": "Ajoute le nom du dossier du mod après le nom du mod dans la liste de Crime.net. Le nom du dossier s'affiche lorsque l'on passe la souris sur le nom du mod.",
+	"PMLH_folder_in_joinlist": "Dossier « Mods » dans la liste des mods sur l'écran de chargement",
+	"PMLH_folder_in_joinlist_desc": "Ajoute le nom du dossier du mod après le nom du mod, sur l'écran de chargement du joueur qui rejoint la partie.",
+	
+	"PMLH_colourchoice": "Couleur finale",
+	"PMLH_green_header": "Première liste",
+	"PMLH_yellow_header": "Deuxième liste",
+	"PMLH_red_header": "Troisième liste",
+	"PMLH_colour1": "Quantité de rouge",
+	"PMLH_colour2": "Quantité de vert",
+	"PMLH_colour3": "Quantité de bleu",
+	
+	"PMLH_joinplayer_list_mods_1": "",
+	"PMLH_joinplayer_list_mods_2": "'s mods:",
+	"PMLH_searchmodname": "Essaie de trouver un mod sur ModWorkshop en tapant son nom",
+	"PMLH_searchmodfolder": "Essaie de trouver le mod sur ModWorkshop en utilisant le nom du dossier du mod",
+	"PMLH_adjustmod": "Ajouter ou supprimer un mod depuis ",
+	"PMLH_list1name": "Premier",
+	"PMLH_list2name": "Deuxième",
+	"PMLH_list3name": "Troisième",
+	"PMLH_list": " liste",
+	"PMLH_adjustmenutitle": "Peer Mod List Highlighter",
+	"PMLH_adjustmenuquestion": "Qu'est-ce que tu veux faire ?",
+	"PMLH_cancelbutton": "Annuler",
+	
+	"PMLH_patch_notes": "Notes de mise à jour",
+	"PMLH_patch_notes_desc": "Cliquez sur ce bouton pour ouvrir les dernières notes de mise à jour dans votre navigateur.",
+	
+	"PMLH_player_profile_inspect_help": "(PMLH) Cliquez ici pour ouvrir le profil Steam de ce joueur dans le navigateur.",
+	"PMLH_player_profile_inspect_text": "Profil Steam",
+	"PMLH_player_profile_inspect_help_epic": "(PMLH) Cet utilisateur utilise la version du jeu disponible via le lanceur Epic ; son profil n'est pas disponible.",
+	"PMLH_player_profile_inspect_text_epic": "Profil Epic",
+}
